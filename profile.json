@@ -1,0 +1,123 @@
+{
+  "design": "chat",
+
+  "name": "Your Name",
+  "nickname": "Nickname",
+  "role": "Your role",
+  "location": "Your City",
+  "status": "Open to your kind of work",
+  "pitch": "I build [what you build] for [who you build it for].",
+  "now": "Right now I'm [what you're working on].",
+  "about": "Two or three sentences about you: what you do, what you finished recently and what you want next.",
+  "closing": "Want to work together? Write to me.",
+
+  "links": [
+    { "label": "See my portfolio", "url": "https://example.com" },
+    { "label": "Read my résumé", "url": "https://example.com/resume" },
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/your-handle" },
+    { "label": "Email me", "url": "mailto:you@example.com" }
+  ],
+
+  "chat": [
+    { "question": "So, who am I talking to?", "answer": "[Nickname]. I'm a [your role]. I build [what you build].", "source": "project-one", "note": "What it proves" },
+    { "question": "What makes your work different?", "answer": "[One true, specific thing about how you work, with a project to back it up.]", "source": "project-two", "note": "What it proves" },
+    { "question": "What are you working on now?", "answer": "[What you're doing this month], and looking for [what you want next].", "source": "current role", "note": "Company, since Mon 20XX" }
+  ],
+
+  "projects": [
+    {
+      "name": "Project One", "repo": "project-one", "url": "https://github.com/your-username/project-one",
+      "tagline": "What it does in seven words",
+      "summary": "does [one thing] for [someone], and shows [something a reader can check].",
+      "more": [{ "label": "Code", "url": "https://github.com/your-username/project-one" }],
+      "start": "2026-01-10", "end": "2026-12-01",
+      "tools": ["Python", "PyTorch", "FastAPI", "Docker"],
+      "chart": { "type": "dots", "done": 80, "total": 100 },
+      "fact": "80 of 100 [things] correct", "detail": "how you measured it"
+    },
+    {
+      "name": "Project Two", "repo": "project-two", "url": "https://github.com/your-username/project-two",
+      "tagline": "What it does in seven words",
+      "summary": "does [one thing] for [someone], and shows [something a reader can check].",
+      "more": [{ "label": "Code", "url": "https://github.com/your-username/project-two" }],
+      "start": "2026-02-15", "end": "2026-11-20",
+      "tools": ["Python", "LangChain", "GitHub Actions"],
+      "chart": { "type": "checks", "rows": [["Check one", "0.00", "min 0.00"], ["Check two", "0.00", "min 0.00"], ["Check three", "0.00", "max 0.00"], ["Check four", "0.00", "max 0.00"], ["Check five", "0.00", "max 0.00"]] },
+      "fact": "All five checks passed", "detail": "date and size of the run"
+    },
+    {
+      "name": "Project Three", "repo": "project-three", "url": "https://github.com/your-username/project-three",
+      "tagline": "What it does in seven words",
+      "summary": "does [one thing] for [someone], and shows [something a reader can check].",
+      "more": [{ "label": "Code", "url": "https://github.com/your-username/project-three" }],
+      "start": "2026-04-01", "end": "2026-10-10",
+      "tools": ["TypeScript", "React", "PostgreSQL"],
+      "chart": { "type": "bars", "rows": [["before", 100, "100 ms"], ["after", 40, "40 ms"], ["cached", 12, "12 ms"]] },
+      "fact": "[What got faster, and by how much]", "detail": "where the numbers come from"
+    },
+    {
+      "name": "Project Four", "repo": "project-four", "url": "https://github.com/your-username/project-four",
+      "tagline": "What it does in seven words",
+      "summary": "does [one thing] for [someone], and shows [something a reader can check].",
+      "more": [{ "label": "Code", "url": "https://github.com/your-username/project-four" }],
+      "start": "2026-05-20", "end": "2026-12-05",
+      "tools": ["Go", "Redis", "Docker", "Kubernetes"],
+      "chart": { "type": "steps", "steps": ["input", "check", "run", "output"] },
+      "fact": "[The step that matters most]", "detail": "languages and tools used"
+    },
+    {
+      "name": "Project Five", "repo": "project-five", "url": "https://github.com/your-username/project-five",
+      "tagline": "What it does in seven words",
+      "summary": "does [one thing] for [someone], and shows [something a reader can check].",
+      "more": [{ "label": "Code", "url": "https://github.com/your-username/project-five" }],
+      "start": "2026-08-01", "end": "2026-11-30",
+      "tools": ["TypeScript", "React"],
+      "chart": { "type": "tags", "off": ["what", "you", "removed"], "on": ["what", "you", "kept", "and", "why", "it", "matters"] },
+      "fact": "[What you simplified]", "detail": "where it runs"
+    },
+    {
+      "name": "Project Six", "repo": "project-six", "url": "https://github.com/your-username/project-six",
+      "tagline": "What it does in seven words",
+      "summary": "does [one thing] for [someone], and shows [something a reader can check].",
+      "more": [{ "label": "Code", "url": "https://github.com/your-username/project-six" }],
+      "start": "2026-09-15", "end": "2026-12-10",
+      "tools": ["Python", "PostgreSQL", "Terraform", "AWS"],
+      "chart": { "type": "hub", "center": "the core", "nodes": ["Part A", "Part B", "Part C", "Part D", "Part E", "Part F"] },
+      "fact": "[What the parts add up to]", "detail": "languages and tools used"
+    }
+  ],
+
+  "skills": [
+    { "group": "Skill group one", "tools": ["PyTorch", "LangChain", "scikit-learn", "Jupyter"] },
+    { "group": "Skill group two", "tools": ["Python", "TypeScript", "FastAPI", "React", "Go", "PostgreSQL", "Redis"] },
+    { "group": "Skill group three", "tools": ["AWS", "Docker", "Kubernetes", "Terraform", "GitHub Actions"] }
+  ],
+
+  "credentials": [
+    { "title": "Award", "where": "Who gave it", "when": "Mon 20XX", "mark": "1st", "shape": "cup" },
+    { "title": "Degree", "where": "University", "when": "Mon 20XX", "mark": "BSc", "shape": "cap" },
+    { "title": "Certificate", "where": "Issuer", "when": "Mon 20XX", "mark": "A", "shape": "gold" },
+    { "title": "Certificate", "where": "Issuer", "when": "Mon 20XX", "mark": "B", "shape": "silver" },
+    { "title": "Current role", "where": "Company", "when": "Mon 20XX", "mark": "Now", "shape": "cubes" }
+  ],
+
+  "transit": {
+    "destination": "Your next stop",
+    "lines": [
+      { "letter": "A", "name": "Line one", "stops": [["School", "Place, 20XX"], ["Degree", "Place, 20XX"], ["Work", "Place, 20XX"]] },
+      { "letter": "B", "name": "Line two", "stops": [["Project One", "what it does"], ["Project Two", "what it does"]] },
+      { "letter": "C", "name": "Line three", "stops": [["Project Three", "what it does"], ["Project Four", "what it does"]] },
+      { "letter": "D", "name": "Line four", "stops": [["Project Five", "what it does"], ["Project Six", "what it does"]] }
+    ]
+  },
+
+  "frontpage": {
+    "edition": "Your field edition",
+    "headline": "A headline about what you build",
+    "story": ["The story of what you do, written in two or three plain sentences.", "A second paragraph with one thing a reader can check."],
+    "caption": "A caption for the picture.",
+    "briefs": [["First brief", "One line about a project."], ["Second brief", "One line about another project."], ["Third brief", "One line about what you do now."]]
+  },
+
+  "pixel": { "skin": "#c98a5e", "hair": "#2b1b17", "jacket": "#3b4a8f" }
+}
