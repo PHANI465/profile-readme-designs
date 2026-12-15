@@ -1,0 +1,40 @@
+name: Refresh author profile
+
+# Only for the author's own profile, whose pictures live on the phani-profile
+# branch. It is skipped in every copy of this template, so you can delete it.
+
+on:
+  schedule:
+    - cron: "23 13 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    if: github.repository == 'PHANI465/profile-readme-designs'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: phani-profile
+
+      - name: Fetch public activity
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 scripts/fetch_activity.py
+
+      - name: Draw the activity graphics
+        run: |
+          python3 scripts/render.py terrain -o live
+          python3 scripts/designs.py all activity -o live
+
+      - name: Save
+        run: |
+          git config user.name "Phaneendra Gavara"
+          git config user.email "127681160+PHANI465@users.noreply.github.com"
+          git add live data/activity.json
+          git diff --cached --quiet || git commit -m "Refresh activity graphics"
+          git push origin phani-profile
