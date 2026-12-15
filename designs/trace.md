@@ -103,7 +103,7 @@ Every number on these cards comes from the project itself. Each card opens the l
 </picture>
 </p>
 
-- **Research:** I work with Prof. Swathi Punathumkandi at ASU on AI and quantum computing for blockchain systems, and wrote [The Quantum-Blockchain Connection](https://claude.ai/artifact/TuuJifpnnqbJ6s5gmKqzGz), a guide to the ideas behind our group's four directions.
+- **Research:** I work with Prof. Swathi Punathumkandi and Prof. Ming Zhao at ASU on AI and quantum computing for blockchain systems, and wrote [The Quantum-Blockchain Connection](https://claude.ai/artifact/TuuJifpnnqbJ6s5gmKqzGz), a guide to the ideas behind our group's four directions.
 - **AWS badges:** [Solutions Architect, Associate](https://www.credly.com/badges/f8d45105-4913-4ebb-9353-36635ff76f65/public_url) · [AI Practitioner](https://www.credly.com/badges/c4f2a25d-6ba4-4349-a5e2-de8bf03459f3)
 - **Anthropic courses:** AI Fluency, Claude Code 101, Claude 101 and Intro to Claude Cowork
 
