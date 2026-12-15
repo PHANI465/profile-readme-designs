@@ -1,0 +1,13 @@
+{
+  "source": "https://github.com/PHANI465/asu-llm-eval/blob/main/results/latest_report.json",
+  "note": "committed run, Sep 12 2026, 10 questions",
+  "gates": [
+    ["Faithfulness", "1.00", "min 0.80"],
+    ["Answer relevancy", "0.94", "min 0.75"],
+    ["Context precision", "0.93", "min 0.60"],
+    ["Hallucination rate", "0.00", "max 0.10"],
+    ["Latency p95", "1.74 s", "max 15 s"],
+    ["Cost per query", "$0.0047", "max $0.02"],
+    ["Error rate", "0.00", "max 0.10"]
+  ]
+}
